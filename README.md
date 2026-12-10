@@ -5,13 +5,13 @@ Games built by me using golang. No AI allowed.
 ## Repo Structure
 
 ```bash
-$ tree
- .
-├──  cli
-│   └──  tick-tack-toe
-│       └──  main.go
-├──  LICENSE
-└── 󰂺 README.md
+$ eza --tree                        
+.
+├── cli
+│   └── tick-tack-toe
+│       └── main.go
+├── LICENSE
+└── README.md
 ```
 
 ## Running a CLI game:
