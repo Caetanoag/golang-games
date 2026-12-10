@@ -6,7 +6,6 @@ Games built by me using golang. No AI allowed.
 
 ```bash
 $ eza --tree                        
-.
 ├── cli
 │   └── tick-tack-toe
 │       └── main.go
