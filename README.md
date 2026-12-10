@@ -1,6 +1,6 @@
 # Golang Games
 
-Games built by me using golang. No AI allowed.
+Games built using golang. No AI. Feel free to contribute by opening a pull request.
 
 ## Repo Structure
 
